@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Task2.Domain</AssemblyName>
+    <PackageId>Task2.Domain</PackageId>
+    <RootNamespace>Task2</RootNamespace>
+  </PropertyGroup>
+
+</Project>
